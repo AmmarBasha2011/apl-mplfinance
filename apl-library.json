@@ -1,0 +1,20 @@
+{
+  "name": "mplfinance",
+  "package": "mplfinance",
+  "version": "1.0.0",
+  "title": "مكتبة mplfinance — مكتبة mplfinance للغة APL للغة APL",
+  "description": "مكتبة mplfinance للغة APL. كلمات عربية للغة APL تلف حزمة mplfinance.",
+  "entry": "mplfinance_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mplfinance"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mplfinance"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mplfinance"
+}
