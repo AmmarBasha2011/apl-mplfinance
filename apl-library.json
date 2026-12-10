@@ -3,7 +3,7 @@
  "package": "mplfinance",
  "version": "1.0.0",
  "title": "مكتبة mplfinance للغة APL",
- "description": "مكتبة mplfinance للغة APL. كلمات عربية للغة APL تلف حزمة mplfinance.",
+ "description": "رسم البيانات المالية بأسماء عربية: المخططات والإضافات عليها.",
  "entry": "mplfinance_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
